@@ -13,7 +13,7 @@ Para implementar la aplicación web, se utilizó el modelo C4 proporcionando dif
 En el diagrama de contexto, se pueden ver los usuarios que interactúan en el sistema que en este caso son los desarrolladores y los reviewers. Para poder visualizar mejor el diagrama, entrar al link:
 
 ### Diagrama de Contenedores ###
-En este diagrama, se muestran los contenedores más importantes para el funcionamiento de la API. Para poder tener una mejor visualización, entrar al link: 
+En este diagrama, se muestran los contenedores más importantes para el funcionamiento de la API. Para poder tener una mejor visualización, entrar al link: https://drive.google.com/file/d/1SD4p0ivLgloqlEmeX50f9A7tB5M_NX2F/view?usp=sharing 
 
 ### Diagrama de Componentes ###
 En este diagrama, se mostrarán los componentes importantes de cada contenedor que permiten el correcto flujo de datos y el funcionamiento de este. Para poder tener una mejor visualización del diagrama, entrar al link:
